@@ -61,7 +61,7 @@ Quantum entanglement is a special property of quantum mechanics in which two or 
 
 However, entanglement does not allow information to travel faster than light.
 
-![Quantum Entanglement](<Quantum Entanglement.png>)
+![Quantum Entanglement](<ENTANGLEMENT.png>)
 
 ### 2.7 Quantum Gates and Quantum Circuits
 
@@ -69,7 +69,7 @@ However, entanglement does not allow information to travel faster than light.
 
 Quantum gates are the basic operations used in quantum computing. They change the state of qubits and help a quantum computer perform calculations. They are similar to logic gates in classical computers, but they work according to the principles of quantum mechanics.
 
-![Quantum Gates](<Quantum Gates.html>)
+![Quantum Gates](<Quantum gates.png>)
 
 Quantum Circuits
 
@@ -77,7 +77,7 @@ A quantum circuit is a sequence of quantum gates arranged to perform a particula
 
 By combining different gates in a suitable order, quantum computers can perform complex quantum computations.
 
-![Quantum Circuit](<Quantum circuit.html>)
+![Quantum Circuit](<Quantum circuits.png>)
 
 
 
