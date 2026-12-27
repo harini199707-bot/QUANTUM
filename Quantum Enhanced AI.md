@@ -93,7 +93,7 @@ Machine Learning (ML) is a subset of Artificial Intelligence that enables comput
 
 Deep Learning (DL) is a subset of Machine Learning that uses neural networks with multiple layers to identify complex patterns in large datasets.
 
-# 3.3 How Classical AI Works
+## 3.3 How Classical AI Works
 
 Classical AI generally operates using conventional computers based on binary bits (0 and 1).
 Its working process involves:
@@ -102,6 +102,14 @@ Its working process involves:
 -**Model training**: Applying algorithms to identify patterns
 -**Prediction**: Using the trained model to make decisions
 -**Evaluation**: Measuring the accuracy and performance of the model
+
+## 3.4 Limitations of Classical AI
+
+-**High computational requirements**: Complex AI tasks may require powerful computers and a lot of processing time
+-**Large data requirements**: Some AI models need huge amounts of data to learn and make accurate predictions
+-**Complex problem-solving**: Solving problems with many possible combinations can be difficult and time-consuming
+-**High energy consumption**: Training large AI models can consume significant amounts of electricity
+-**Limited efficiency**: Traditional computers may struggle with certain highly complex computational problems
 
 
 
