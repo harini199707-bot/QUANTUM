@@ -111,6 +111,17 @@ Its working process involves:
 -**High energy consumption**: Training large AI models can consume significant amounts of electricity
 -**Limited efficiency**: Traditional computers may struggle with certain highly complex computational problems
 
+### 4. Introduction to Quantum Enhanced AI 
+
+## 4.1 What is Quantum Enhanced AI?
+
+Quantum Enhanced Artificial Intelligence refers to the Integration of quantum computing techniques with Artificial Intelligence to potentially improve the efficiency of certain computational tasks. 
+
+It combines the principles of quantum mechanics, such as superposition, entanglement and interference, with AI algorithms to develop new approaches to machine learning, optimization and data analysis. These properties can help quantum algorithms explore certain computational problems in ways that differ from classical approaches. 
+
+
+
+
 
 
 
