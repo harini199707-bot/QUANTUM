@@ -79,6 +79,18 @@ By combining different gates in a suitable order, quantum computers can perform 
 
 ![Quantum Circuit](<Quantum circuits.png>)
 
+### 3. Fundamentals of Artificial Intelligence
+
+## 3.1 What is Artificial Intelligence?
+
+Artificial intelligence is a branch of computer science that focuses on developing machines and systems capable of performing tasks that typically require human intelligence. These tasks include learning, reasoning, problem-solving, decision-making and understanding patterns in data. 
+
+AI systems use algorithms and computational models to analyse large amounts of information, identify relationships and make predictions or decisions. 
+
+
+
+
+
 
 
 
