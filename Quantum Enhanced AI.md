@@ -87,6 +87,12 @@ Artificial intelligence is a branch of computer science that focuses on developi
 
 AI systems use algorithms and computational models to analyse large amounts of information, identify relationships and make predictions or decisions. 
 
+## 3.2 Machine Learning and Deep Learning
+
+Machine Learning (ML) is a subset of Artificial Intelligence that enables computers to learn from data and improve their performance without being programmed explicitly for every task.
+
+Deep Learning (DL) is a subset of Machine Learning that uses neural networks with multiple layers to identify complex patterns in large datasets.
+
 
 
 
